@@ -14,7 +14,7 @@
 | [Chapter 6](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/Chapter%206.pdf) | [**Khadija**](https://www.linkedin.com/in/khadija-sharif-00483b332/) |
 | [Chapter 7](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/Chapter_7.pdf) | [**Lala**](https://www.linkedin.com/in/lala-ibadullayeva/) |
 | [Chapter 8](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/Chapter_8.pdf) | [**Suleyman**](https://www.linkedin.com/in/suleiman-hajizadeh-609732213/?isSelfProfile=false) |
-| Chapter 9 | Kifayat |
+| [Chapter 9](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/Aggarwal_Fesil_9_az_duzeldilmis.docx.pdf) | [**Kifayat**](https://www.linkedin.com/in/kifayat-aliyeva/) |
 | [Chapter 10](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/Chapter%2010.pdf) | [**Roza**](https://www.linkedin.com/in/roza-gasimova-095857326/) |
 | [Chapter 11](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/chapter_11_aze%20lang.pdf) | [**Susan**](https://www.linkedin.com/in/susan-hasanova-7a659a276/) |
 
