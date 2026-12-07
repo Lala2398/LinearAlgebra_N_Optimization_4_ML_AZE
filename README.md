@@ -16,7 +16,7 @@
 | [Chapter 8](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/Chapter_8.pdf) | [**Suleyman**](https://www.linkedin.com/in/suleiman-hajizadeh-609732213/?isSelfProfile=false) |
 | Chapter 9 | Kifayat |
 | [Chapter 10](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/Chapter%2010.pdf) | [**Roza**](https://www.linkedin.com/in/roza-gasimova-095857326/) |
-| Chapter 11 | Susan |
+| [Chapter 11](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/chapter_11_aze%20lang.pdf) | [**Susan**](https://www.linkedin.com/in/susan-hasanova-7a659a276/) |
 
 ## Project Goals
 
