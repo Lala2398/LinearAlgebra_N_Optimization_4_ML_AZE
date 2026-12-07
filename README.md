@@ -10,7 +10,7 @@
 | [Chapter 2](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/Chapter%202.pdf) | [**Nigar**](linkedin.com/in/nigar-shx) |
 | Chapter 3 | Sevinj |
 | [Chapter 4](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/Chapter%204.pdf) | [**Nargiz**](https://www.linkedin.com/in/nargiz-ismay%C4%B1ll%C4%B1/) |
-| Chapter 5 | Gunel |
+| [Chapter 5](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/Chapter_5_AZ.pdf) | [**Gunel**](https://www.linkedin.com/in/gunelalizada) |
 | [Chapter 6](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/Chapter%206.pdf) | [**Khadija**](https://www.linkedin.com/in/khadija-sharif-00483b332/) |
 | [Chapter 7](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/Chapter_7.pdf) | [**Lala**](https://www.linkedin.com/in/lala-ibadullayeva/) |
 | [Chapter 8](https://github.com/Lala2398/LinearAlgebra_N_Optimization_4_ML_AZE/blob/main/Chapter_8.pdf) | [**Suleyman**](https://www.linkedin.com/in/suleiman-hajizadeh-609732213/?isSelfProfile=false) |
