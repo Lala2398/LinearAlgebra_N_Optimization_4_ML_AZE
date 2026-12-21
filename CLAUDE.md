@@ -1,158 +1,72 @@
-- # LLM Wiki
-    
+---
+title: "CLAUDE — LLM Wiki Maintainer Instructions"
+repo: "SuleimanHajizadeh/LinearAlgebra_N_Optimization_4_ML_AZE"
+organization: "SuleimanHajizadeh"
+type: schema
+languages: [en, az]
+tags: [llm-wiki, schema, claude, skip-worktree, obsidian]
+created: 2026-12-20
+updated: 2026-12-20
+---
 
-- A personal knowledge base maintained by Claude Code.
-    
-- Based on Andrej Karpathy's LLM Wiki pattern.
-    
+# CLAUDE.md — LLM Wiki Maintainer Specification
 
-- ## Purpose
-    
+> See also: [AGENTS.md](AGENTS.md) · [Wiki Index](wiki/index.md) · [Overview](wiki/overview.md) · [Raw Sources](wiki/raw/README.md) · [Log](wiki/log.md)
 
-- This wiki is a structured, interlinked knowledge base for planning a trip to Japan.
-    
-- Claude maintains the wiki. The human curates sources, asks questions, and guides the analysis.
-    
+---
 
-- ## Folder structure
-    
+## 🇬🇧 English
 
-- ```
-    
-- raw/ -- source documents (immutable -- never modify these)
-    
-- wiki/ -- markdown pages maintained by Claude
-    
-- wiki/index.md -- table of contents for the entire wiki
-    
-- wiki/log.md -- append-only record of all operations
-    
-- ```
-    
+### Role & Scope
+This file configures Claude Code and compatible LLM agents as disciplined maintainers of the **bilingual (EN + AZ) LLM Wiki** for `SuleimanHajizadeh/LinearAlgebra_N_Optimization_4_ML_AZE`, replacing the earlier 2026-08-16 generic template in `HEAD` with domain-grounded rules for this repository.
 
-- ## Ingest workflow
-    
+### Three-Layer Architecture
+- **Raw Sources**: Tracked files in Git `HEAD` (`README.md`, `chapter_8_az.*`, `Chapter_7.pdf`, `Chapter_8.pdf`, `1660642748.pdf`, `figure_8_*`, `.obsidian/*`, and historical `HEAD:wiki/*`). Read-only; never modify. Indexed in [wiki/raw/README.md](wiki/raw/README.md).
+- **The Wiki (`wiki/`)**:
+  - [wiki/index.md](wiki/index.md) — Central catalog linking every page
+  - [wiki/overview.md](wiki/overview.md) — Project overview & translation context
+  - [wiki/log.md](wiki/log.md) — Chronological audit trail (`## [YYYY-MM-DD] <op> | <title>`)
+  - [wiki/entities/translation-chapters-catalog.md](wiki/entities/translation-chapters-catalog.md) — Chapter & translator roster
+  - [wiki/entities/chapter-8-assets-and-pipeline.md](wiki/entities/chapter-8-assets-and-pipeline.md) — Chapter 8 source/diagram/Obsidian pipeline
+  - [wiki/concepts/matrix-factorization-and-svd.md](wiki/concepts/matrix-factorization-and-svd.md) — Core MF, SVD, K-Means, ALS, NMF
+  - [wiki/concepts/weighted-nonlinear-and-glrm-factorization.md](wiki/concepts/weighted-nonlinear-and-glrm-factorization.md) — Weighted, Logistic, MMMF, GLRM, FM
+  - [wiki/concepts/azerbaijani-ml-terminology.md](wiki/concepts/azerbaijani-ml-terminology.md) — Verified AZ–EN terminology glossary
+  - [wiki/syntheses/knowledge-map.md](wiki/syntheses/knowledge-map.md) — Reading path & Obsidian graph map
+- **The Schema**: [AGENTS.md](AGENTS.md) and this file (`CLAUDE.md`).
 
-- When the user adds a new source to `raw/` and asks you to ingest it:
-    
+### Skip-Worktree Safety Protocol (Mandatory)
+1. Never run `git checkout`, `git reset --hard`, or open iCloud-offloaded binary/PDF files.
+2. Only inspect repository structure and small text files with `git -c core.quotePath=false -C <path> ls-tree -r --name-only HEAD` and `git -C <path> show HEAD:<path>`.
+3. Never invent content for unread PDFs (`1660642748.pdf`, `Chapter_7.pdf`, `Chapter_8.pdf`) or chapters absent from `HEAD`.
+4. Never run `git commit` or `git push`.
 
-- 1. Read the full source document
-    
-- 2. Discuss key takeaways with the user before writing anything
-    
-- 3. Create a summary page in `wiki/` named after the source
-    
-- 4. Create or update concept pages for each major idea or entity
-    
-- 5. Add wiki-links ([[page-name]]) to connect related pages
-    
-- 6. Update `wiki/index.md` with new pages and one-line descriptions
-    
-- 7. Append an entry to `wiki/log.md` with the date, source name, and what changed
-    
+### Operations (Ingest · Query · Lint) & Conventions
+- **Ingest**: Read safe text diffs/trees -> update EN+AZ wiki pages -> update [wiki/index.md](wiki/index.md) -> append entry to [wiki/log.md](wiki/log.md).
+- **Query**: Start at [wiki/index.md](wiki/index.md), follow relative links, cite exact tracked paths, and save reusable syntheses under `wiki/syntheses/`.
+- **Lint**: Check for orphan nodes, broken relative links, missing EN or AZ sections, and outdated counts.
+- **YAML Frontmatter**: Required on all files (`title`, `repo`, `organization`, `type`, `languages: [en, az]`, `tags`, `created`, `updated`).
+- **Linking**: Use relative Markdown links `` `[Label](relative/path.md)` `` across all pages for a connected Obsidian Graph View.
 
-- A single source may touch 10-15 wiki pages. That is normal.
-    
+---
 
-- ## Page format
-    
+## 🇦🇿 Azərbaycan dili
 
-- Every wiki page should follow this structure:
-    
+### Rol və Əhatə Dairəsi
+Bu fayl Claude Code və uyğun LLM agentlərini `SuleimanHajizadeh/LinearAlgebra_N_Optimization_4_ML_AZE` repozitoriyasının **ikidilli (EN + AZ) LLM Vikisi** üçün intizamlı qoruyucu kimi konfiqurasiya edir və `HEAD`-dəki 2026-08-16 tarixli köhnə şablonu bu repozitoriyaya uyğun real qaydalarla əvəzləyir.
 
-- ```markdown
-    
-- # Page Title
-    
+### Üçqatlı Arxitektura
+- **Xam Mənbələr**: Git `HEAD`-də izlənilən fayllar (`README.md`, `chapter_8_az.*`, `Chapter_7.pdf`, `Chapter_8.pdf`, `1660642748.pdf`, `figure_8_*`, `.obsidian/*` və tarixi `HEAD:wiki/*`). Yalnız oxunaqlıdır; dəyişdirilməz. Kataloqu [wiki/raw/README.md](wiki/raw/README.md) səhifəsindədir.
+- **Viki (`wiki/`)**: Bütün səhifələr [wiki/index.md](wiki/index.md)-də kataloqlaşdırılıb, [wiki/overview.md](wiki/overview.md) ümumi icmalı, [wiki/log.md](wiki/log.md) isə xronoloji jurnalı saxlayır.
+- **Sxem**: [AGENTS.md](AGENTS.md) və bu fayl (`CLAUDE.md`).
 
-- **Summary**: One to two sentences describing this page.
-    
+### Skip-Worktree Təhlükəsizlik Protokolu (Məcburi)
+1. Heç vaxt `git checkout`, `git reset --hard` icra etməyin və iCloud-da saxlanılan ikili/PDF fayllarını açmayın.
+2. Yalnız `git -c core.quotePath=false -C <path> ls-tree -r --name-only HEAD` və `git -C <path> show HEAD:<path>` əmrlərindən istifadə edin.
+3. Oxunmamış PDF-lər və `HEAD`-də olmayan fəsillər üçün məzmun uydurmayın.
+4. `git commit` və ya `git push` icra etməyin.
 
-- **Sources**: List of raw source files this page draws from.
-    
-
-- **Last updated**: Date of most recent update.
-    
-
-- ---
-    
-
-- Main content goes here. Use clear headings and short paragraphs.
-    
-
-- Link to related concepts using [[wiki-links]] throughout the text.
-    
-
-- ## Related pages
-    
-
-- - [[related-concept-1]]
-    
-- - [[related-concept-2]]
-    
-- ```
-    
-
-- ## Citation rules
-    
-
-- - Every factual claim should reference its source file
-    
-- - Use the format (source: filename.pdf) after the claim
-    
-- - If two sources disagree, note the contradiction explicitly
-    
-- - If a claim has no source, mark it as needing verification
-    
-
-- ## Question answering
-    
-
-- When the user asks a question:
-    
-
-- 1. Read `wiki/index.md` first to find relevant pages
-    
-- 2. Read those pages and synthesize an answer
-    
-- 3. Cite specific wiki pages in your response
-    
-- 4. If the answer is not in the wiki, say so clearly
-    
-- 5. If the answer is valuable, offer to save it as a new wiki page
-    
-
-- Good answers should be filed back into the wiki so they compound over time.
-    
-
-- ## Lint
-    
-
-- When the user asks you to lint or audit the wiki:
-    
-
-- - Check for contradictions between pages
-    
-- - Find orphan pages (no inbound links from other pages)
-    
-- - Identify concepts mentioned in pages that lack their own page
-    
-- - Flag claims that may be outdated based on newer sources
-    
-- - Check that all pages follow the page format above
-    
-- - Report findings as a numbered list with suggested fixes
-    
-
-- ## Rules
-    
-
-- - Never modify anything in the `raw/` folder
-    
-- - Always update `wiki/index.md` and `wiki/log.md` after changes
-    
-- - Keep page names lowercase with hyphens (e.g. `machine-learning.md`)
-    
-- - Write in clear, plain language
-    
-- - When uncertain about how to categorize something, ask the user
+### Əməliyyatlar (Ingest · Query · Lint) və Qaydalar
+- **Ingest**: Təhlükəsiz mətn yoxlaması -> EN+AZ viki səhifələrinin yenilənməsi -> [wiki/index.md](wiki/index.md) və [wiki/log.md](wiki/log.md) yeniləməsi.
+- **Query**: [wiki/index.md](wiki/index.md) üzərindən axtarış -> nisbi keçidlərlə oxuma -> mənbə istinadlı cavab və `wiki/syntheses/`-də saxlama.
+- **Lint**: Yetim səhifələri, qırıq keçidləri, çatışmayan EN/AZ bölmələrini və köhnəlmiş statistikaları yoxlayın.
+- **YAML Başlıq və Keçidlər**: Bütün səhifələrdə standart YAML frontmatter və nisbi Markdown keçidləri (`` `[Ad](nisbi/yol.md)` ``) məcburidir.
